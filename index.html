@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokemones 2020</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-image:"" rgba(178, 233, 255, 0.458);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      margin: 30px 0;
+      color: #333;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      padding: 30px;
+    }
+
+    .pokemon {
+      width: 260px;
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      color: white;
+      box-shadow: 4px 6px 15px rgba(0, 0, 0, 0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .pokemon:hover {
+      transform: translateY(-8px);
+      box-shadow: 6px 10px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .pokemon img {
+      width: 180px;
+      height: 180px;
+      border-radius: 15px;
+      background: transparent;
+      object-fit: contain;
+    }
+
+    .pokemon h2 {
+      margin: 15px 0 10px;
+      font-size: 1.8rem;
+    }
+
+    .pokemon p {
+      font-size: 1.1rem;
+    }
+
+    .Pikachu {
+      background-color: #FFD700;
+      color: #fcfcfc;
+    }
+
+    .Charmander {
+      background-color: #ec6a3a;
+    }
+
+    .Mewtwo {
+      background-color: #b475ee;
+    }
+
+    .Bulbasaur {
+      background-color: #498749;
+    }
+
+    .Charizar {
+      background-color: #cd5d30;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Pokemones 2020</h1>
+
+  <div class="container">
+
+    <div class="pokemon Pikachu">
+      <img src="pikachu.jpg" alt="Pikachu">
+      <h2>Pikachu</h2>
+      <p>Un Pokémon de tipo eléctrico muy amigable y el compañero icónico de Ash Ketchum.</p>
+    </div>
+
+    <div class="pokemon Charmander">
+      <img src="charmander.jpg" alt="Charmander">
+      <h2>Charmander</h2>
+      <p>Pokémon de tipo fuego. Su cola siempre está encendida con una llama que refleja su salud.</p>
+    </div>
+
+    <div class="pokemon Mewtwo">
+      <img src="mwtwo.jpg" alt="Mewtwo">
+      <h2>Mewtwo</h2>
+      <p>Un Pokémon legendario de tipo psíquico, creado artificialmente a partir del ADN de Mew.</p>
+    </div>
+
+    <div class="pokemon Bulbasaur">
+      <img src="bulbasaur.jpg" alt="Bulbasaur">
+      <h2>Bulbasaur</h2>
+      <p>Pokémon tipo planta/veneno que lleva una semilla en su lomo, la cual crece con él.</p>
+    </div>
+
+    <div class="pokemon Charizar">
+      <img src="charizard.jpg" alt="Charizard">
+      <h2>Charizard</h2>
+      <p>Pokemon tipo fuego/volador, apareció por primera vez en Red y Blue y es uno de los mas conocidos</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
